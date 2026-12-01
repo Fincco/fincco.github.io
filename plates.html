@@ -57,7 +57,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-of
 .plate .reg{border-left:.05em solid var(--pf);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 .3em}
 .plate .reg span{font-size:.62em}.plate .reg small{font-size:.24em;letter-spacing:.1em}
 .plate .band.bx{flex-direction:column;justify-content:center;gap:.25em;padding:0 .55em;border-right:.06em solid var(--pf);font-size:.4em;font-weight:700}
-.plate .band u{display:block;width:1.5em;height:1em;background:linear-gradient(#0057b8 50%,#ffd700 50%)}
+.plate .band.bx u{display:block;width:1.5em;height:1em;background:linear-gradient(#0057b8 50%,#ffd700 50%)}
 #show[data-t] .plate{box-shadow:0 0 0 3px var(--rc),0 0 34px var(--rc)}
 #show.pop .plate{animation:land .28s ease-out}
 @keyframes land{from{transform:translateY(-16px) scale(.93)}to{transform:none}}
@@ -96,6 +96,20 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-of
 .fx .rn{letter-spacing:.25em;font-weight:600;margin-bottom:12px}
 .fx .pr{font:700 54px/1 'Barlow Condensed',sans-serif;margin:14px 0 6px}
 .fx p{margin:2px 0;color:#c4cad4}
+.tabs{display:flex;gap:10px;margin-bottom:12px}
+.tabs button{background:transparent;color:var(--ink);border:0;border-bottom:3px solid transparent;font:700 24px 'Barlow Condensed',sans-serif;padding:0 4px 2px;cursor:pointer}
+.tabs button[aria-selected="true"]{border-bottom-color:var(--sig)}
+.gear{margin-top:6px;background:transparent;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:2px 10px;font:600 13px Barlow,sans-serif;cursor:pointer}
+.sw{display:flex;gap:10px;align-items:flex-start;cursor:pointer;margin-top:10px}.sw small{color:var(--mute);font-size:14px}
+.plate.xp{height:calc(var(--h)*1em);min-width:calc(var(--h)*1em*var(--ar));align-items:stretch}
+.plate.xp .mid{flex:1;padding:0 .4em}
+.plate .mid:has(.bar){justify-content:space-between}
+.plate .band.ec{flex-direction:column;justify-content:center;gap:.25em;padding:0 .6em;font-size:.3em;font-weight:700}
+.plate svg.eu{display:block;width:2.4em;height:2.4em}
+.plate .band.rb{background:#003399;color:#fff;font-size:.34em;padding:0 .6em}
+.plate .sub.bar{align-self:stretch;background:#003399;color:#fff;text-align:center;padding:.15em .6em;margin:0 -.4em .15em}
+.plate .btm{font-size:.3em;letter-spacing:.12em;font-weight:600;margin-top:.15em}
+.plate u.rf{display:inline-block;width:1em;height:.62em;vertical-align:middle;background:linear-gradient(#fff 33%,#1c57a5 33% 66%,#d52b1e 66%);outline:1px solid #0004}
 .dform{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
 .dform label{display:flex;flex-direction:column;gap:2px;font-size:14px;color:var(--mute)}
 .dform .chk{flex-direction:row;align-items:center;gap:6px}
@@ -106,8 +120,9 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-of
 .plate.mis .mid>span:last-child{display:inline-block;transform:rotate(-2.5deg) skewX(-8deg);text-shadow:.05em .04em 0 #0007;opacity:.85}
 </style></head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="eus" fill="#fc0"><polygon transform="rotate(0) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(30) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(60) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(90) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(120) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(150) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(180) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(210) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(240) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(270) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(300) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/><polygon transform="rotate(330) translate(0,-36)" points="0,-12 2.82,-3.88 11.41,-3.71 4.56,1.48 7.05,9.71 0,4.8 -7.05,9.71 -4.56,1.48 -11.41,-3.71 -2.82,-3.88"/></g></defs></svg>
 <div class="wrap">
-<header><h1>Plate Spinner</h1><div class="cash"><div class="money" id="money"></div><small id="stat"></small></div></header>
+<header><h1>Plate Spinner</h1><div class="cash"><div class="money" id="money"></div><small id="stat"></small><button class="gear" id="gear">Settings</button></div></header>
 <section class="panel stage">
 <div class="road"><div id="show" title="Double-click to inspect"></div></div>
 <div class="below">
@@ -119,11 +134,14 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-of
 </div></section>
 <section class="panel" style="grid-area:o"><h2>Buyers</h2><div id="ords"></div></section>
 <section class="panel" style="grid-area:u"><h2>Upgrades</h2><div id="ups"></div></section>
-<section class="panel" style="grid-area:g"><h2>Garage <span id="cnt" class="lv"></span></h2>
+<section class="panel" style="grid-area:g"><div class="tabs" role="tablist"><button role="tab" id="tg" aria-selected="true">Garage <span id="cnt" class="lv"></span></button><button role="tab" id="th" aria-selected="false">History</button></div>
+<div id="gtab">
 <p class="empty" style="margin:0 0 10px">Bulk sell skips plates a buyer is asking for.</p>
 <div class="bulk" id="bulk"><button data-t="0"></button><button data-t="1"></button><button data-t="2"></button></div>
-<div class="grid" id="inv"></div></section>
+<div class="grid" id="inv"></div></div>
+<div id="htab" hidden><div class="pick" id="hf"></div><p class="empty" id="hs" style="margin:0 0 10px"></p><div class="grid" id="hl"></div><div class="bulk" style="margin:10px 0 0"><button id="hm" hidden>Show more</button></div></div></section>
 </div>
+<div class="ov" id="set" hidden role="dialog" aria-modal="true" aria-label="Settings"><div class="insc" style="width:min(460px,100%)"><h2>Settings</h2><label class="sw"><input type="checkbox" id="exp"><span><b>Experimental realism mode</b><br><small>Redraws plates closer to the real ones: true proportions, EU star rings, French side bands, the Russian flag, US state slogans and the Brazilian blue stripe. It only changes how plates look, not prices or odds. It applies to every plate at once and you can turn it off any time.</small></span></label><div class="bulk" style="margin:14px 0 0"><button id="setx">Close</button></div></div></div>
 <div class="ov" id="dbg" hidden role="dialog" aria-modal="true" aria-label="Debug mode"><div class="insc" style="width:min(720px,100%)"><h2>Debug mode</h2><p class="empty" style="margin-bottom:10px">Nothing here changes your money, plates or saved progress.</p><div class="stage2" id="dpv"></div>
 <div class="dform"><label>Country <select id="dc"></select></label><label>Variant <select id="dv"></select></label><label>Format <select id="df"></select></label><label>Rarity <select id="dt"></select></label><label>Plate text <input id="dn" autocomplete="off"></label><label>State or region <input id="dx" autocomplete="off"></label><label class="chk"><input type="checkbox" id="dm"> Misprint</label></div>
 <div class="bulk"><button id="dr">Randomize text</button><button id="di">Inspect and flex</button><button id="dz">Close</button></div>
@@ -186,6 +204,10 @@ function tierOf(n,c,fm){
  const b=same(l)?(l.length>3?4:l.length>2?3:1):l.length>2&&l[0]==l[l.length-1]?1:0;
  return Math.min(5,Math.max(a,b)+(a&&b?1:0)+(special(n)?1:0))}
 let W=null;
+const XP={UA:{ar:4.7,h:1.2},RU:{ar:4.6,h:1.2},KZ:{ar:4.6,h:1.2},
+ US:{ar:2,h:2.3,sl:{California:'dmv.ca.gov',Texas:'The Lone Star State',Florida:'Sunshine State','New York':'Empire State',Nevada:'The Silver State',Alaska:'The Last Frontier',Hawaii:'Aloha State',Utah:'Greatest Snow on Earth',Ohio:'Birthplace of Aviation',Maine:'Vacationland'}},
+ DE:{ar:4.7,h:1.2,eu:1},GB:{ar:4.5,h:1.2,bt:'UK'},PL:{ar:4.7,h:1.2,eu:1},FR:{ar:4.7,h:1.2,eu:1,rb:1},IT:{ar:4.7,h:1.2,eu:1},ES:{ar:4.7,h:1.2,eu:1},
+ TR:{ar:4.7,h:1.2},BR:{ar:3.1,h:1.9,bar:1},CA:{ar:2,h:2.3},AU:{ar:2.8,h:1.9},IN:{ar:4.2,h:1.2},SU:{ar:4.2,h:1.3}};
 const RK=['D','C','B','A','S','SS'];
 let LAST=null,INS=null,FX=false;
 function odds(p){const o=B[p.t]/B.reduce((a,b)=>a+b)*(vo(p)?vo(p).w/100:1)*(p.mp?.004:1);return 'about 1 in '+Math.round(1/o).toLocaleString('en-US')}
@@ -218,10 +240,10 @@ function make(code,t,fm){const b=C[code],al=b.alts?Object.keys(b.alts)[0]:'',fk=
  if(Math.random()<.07*(1+.05*S.luck)){const s=pickSp(c);if(s){if(s.w){const i=(c.wo||0)+R((c.wl||c.nl)-s.w.length+1);l=l.slice(0,i)+s.w+l.slice(i+s.w.length)}else{const i=R(d.length-s.m.length+1);d=d.slice(0,i)+s.m+d.slice(i+s.m.length)}}}
  const n=c.f(d,l,x),sp=special(n),tt=Math.min(5,t+(sp?1:0));
  return{c:code,t:tt,x,fm:fk,mp:mp?1:0,sp,vr:vr?vr.n:'',n,v:Math.round(T[tt].v*c.m*(vr?vr.m:1)*(mp?3:1)*(.85+Math.random()*.3))}}
-function plate(p,cls){const c={...C[p.c],...(p.fm?C[p.c].alts[p.fm]:{}),...(vo(p)||{})};
- return `<div class="plate ${cls||''}${p.mp?' mis':''}" style="--pb:${c.pb||'#fff'};--pf:${c.pf||'#14171c'};--bb:${c.bb||'#000'};--bf:${c.bf||'#fff'}">${c.band||c.bx?`<div class="band${c.bx?' bx':''}">${c.bx?'<u></u>'+p.x:c.band}</div>`:''}<div class="mid">${c.sub?`<span class="sub">${p.x}</span>`:''}<span>${p.h||p.n}</span></div>${c.reg?`<div class="reg"><span>${p.x}</span><small>RUS</small></div>`:''}</div>`}
+function plate(p,cls){const c={...C[p.c],...(p.fm?C[p.c].alts[p.fm]:{}),...(vo(p)||{})},X=S.exp?(XP[p.c]||{}):null;
+ return `<div class="plate ${cls||''}${p.mp?' mis':''}${X?' xp':''}" style="${X?`--ar:${X.ar||4.7};--h:${X.h||1.25};`:''}--pb:${c.pb||'#fff'};--pf:${c.pf||'#14171c'};--bb:${c.bb||'#000'};--bf:${c.bf||'#fff'}">${c.band||c.bx?`<div class="band${c.bx?' bx':''}${X&&X.eu?' ec':''}">${c.bx?'<u></u>'+p.x:(X&&X.eu?'<svg class="eu" viewBox="-50 -50 100 100"><use href="#eus"/></svg>':'')+(X&&X.bt||c.band)}</div>`:''}<div class="mid">${c.sub?`<span class="sub${X&&X.bar?' bar':''}">${p.x}</span>`:''}<span>${p.h||p.n}</span>${X&&X.sl&&X.sl[p.x]?`<span class="btm">${X.sl[p.x]}</span>`:''}</div>${c.reg?`<div class="reg"><span>${p.x}</span><small>RUS${X?' <u class="rf"></u>':''}</small></div>`:''}${X&&X.rb?`<div class="band rb">${p.x||'75'}</div>`:''}</div>`}
 
-let S={money:60,spins:0,pick:'ANY',luck:0,hag:0,cheap:0,speed:0,reach:0,auto:0,as:false,inv:[],uid:1,orders:[],oid:1};
+let S={money:60,spins:0,pick:'ANY',luck:0,hag:0,cheap:0,speed:0,reach:0,auto:0,as:false,inv:[],uid:1,orders:[],oid:1,hist:[],exp:false};
 try{const s=JSON.parse(localStorage.getItem('plates1')||'null');if(s)S=Object.assign(S,s)}catch(e){}
 const save=()=>{try{localStorage.setItem('plates1',JSON.stringify(S))}catch(e){}};
 const cost=()=>Math.round(20*.96**S.cheap),sellV=p=>Math.round(p.v*(1+.08*S.hag)),avail=()=>ORDER.slice(0,4+S.reach);
@@ -265,7 +287,7 @@ function land(p){
  sh.innerHTML=plate(p);sh.style.setProperty('--rc',t.c);sh.dataset.t=p.t;void sh.offsetWidth;sh.classList.add('pop');
  let msg=`<b style="color:${t.c}">${t.n}</b> ${p.mp?'misprinted ':''}${p.vr?p.vr+' ':''}${p.fm?C[p.c].alts[p.fm].n.toLowerCase()+' ':''}${C[p.c].n} plate, worth ${usd(sellV(p))}.${p.sp?' Special combo: '+p.sp+'.':''}`;
  if(auto){S.money+=sellV(p);msg+=' Auto-sold.'}else S.inv.unshift(p);
- tickOrders();g('res').innerHTML=msg;ui();save()}
+ S.hist.unshift({...p});if(S.hist.length>2000)S.hist.length=2000;tickOrders();g('res').innerHTML=msg;ui();save()}
 function sell(id){const i=S.inv.findIndex(p=>p.id==id);if(i<0)return;S.money+=sellV(S.inv[i]);S.inv.splice(i,1);ui();save()}
 function ui(){
  if(!busy&&S.money<cost()&&!S.inv.length){S.money+=cost()*2;g('res').textContent='Out of cash and plates. A parking refund of '+usd(cost()*2)+' just came in.'}
@@ -280,7 +302,7 @@ function ui(){
  g('cnt').textContent=inv.length+' plates';
  g('inv').innerHTML=inv.length?inv.map(p=>`<div class="card" data-pid="${p.id}" style="--rc:${T[p.t].c}">${plate(p)}<span>${p.mp?'Misprint ':''}${p.vr?p.vr+' ':''}${p.sp?p.sp+' combo, ':''}${T[p.t].n}, ${usd(sellV(p))}${hold(p)?' (a buyer wants this)':''}</span><div class="act"><button data-id="${p.id}">Sell</button><button data-in="${p.id}">Inspect</button>${p.rr?'<small>Rerolled</small>':`<button data-rr="${p.id}">Reroll</button>`}</div></div>`).join(''):'<p class="empty">No plates yet. Spin one.</p>';
  g('bulk').querySelectorAll('button').forEach(b=>{const t=+b.dataset.t,l=sellable(t);
-  b.textContent=`Sell up to ${T[t].n} (${usd(l.reduce((a,p)=>a+sellV(p),0))})`;b.disabled=!l.length});bench()}
+  b.textContent=`Sell up to ${T[t].n} (${usd(l.reduce((a,p)=>a+sellV(p),0))})`;b.disabled=!l.length});bench();hist()}
 g('spin').onclick=spin;
 g('pick').onclick=e=>{const b=e.target.closest('button[data-c]');if(!b||b.disabled)return;S.pick=b.dataset.c;ui();save()};
 g('as').onchange=e=>{S.as=e.target.checked;save()};
@@ -296,6 +318,25 @@ g('ups').onclick=e=>{const b=e.target.closest('button[data-k]');if(!b)return;
 g('inv').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.id)sell(b.dataset.id);else if(b.dataset.in)openIns(S.inv.find(x=>x.id==b.dataset.in));else if(b.dataset.rr){W={id:+b.dataset.rr,k:new Set()};bench();g('bench').scrollIntoView({block:'center'})}};
 g('bpl').onclick=e=>{const i=e.target.closest('i.k');if(!i||!W)return;const k=+i.dataset.i;W.k.has(k)?W.k.delete(k):W.k.add(k);bench()};
 g('bx').onclick=()=>{W=null;bench()};
+let HT=-1,HN=60;
+function hist(){
+ if(g('htab').hidden)return;
+ const L=S.hist;
+ g('hf').innerHTML=[-1,...T.map((t,i)=>i)].map(i=>`<button data-h="${i}" aria-pressed="${HT==i}">${i<0?'All ('+L.length+')':T[i].n+' ('+L.filter(p=>p.t==i).length+')'}</button>`).join('');
+ const f=L.map((p,i)=>[p,i]).filter(([p])=>HT<0||p.t==HT),sh=f.slice(0,HN),best=L.reduce((a,p)=>!a||p.v>a.v?p:a,null);
+ g('hs').textContent=L.length?`Best roll: ${T[best.t].n} ${C[best.c].n} plate, ${usd(sellV(best))}. Showing ${sh.length} of ${f.length}. History keeps your last 2,000 rolls.`:'Nothing rolled yet. Every plate you spin will show up here.';
+ g('hl').innerHTML=sh.map(([p,i])=>`<button class="card" data-hi="${i}" style="--rc:${T[p.t].c}">${plate(p)}<span>${p.mp?'Misprint ':''}${p.vr?p.vr+' ':''}${T[p.t].n}, ${C[p.c].n}</span></button>`).join('');
+ g('hm').hidden=f.length<=HN}
+g('tg').onclick=()=>{g('gtab').hidden=false;g('htab').hidden=true;g('tg').setAttribute('aria-selected','true');g('th').setAttribute('aria-selected','false')};
+g('th').onclick=()=>{g('gtab').hidden=true;g('htab').hidden=false;g('th').setAttribute('aria-selected','true');g('tg').setAttribute('aria-selected','false');HN=60;hist()};
+g('hf').onclick=e=>{const b=e.target.closest('button');if(!b)return;HT=+b.dataset.h;HN=60;hist()};
+g('hl').onclick=e=>{const b=e.target.closest('button');if(b)openIns(S.hist[+b.dataset.hi])};
+g('hm').onclick=()=>{HN+=60;hist()};
+g('gear').onclick=()=>{g('exp').checked=!!S.exp;g('set').hidden=false};
+g('exp').onchange=e=>{S.exp=e.target.checked;save();ui();if(LAST&&!busy)g('show').innerHTML=plate(LAST);if(!g('dbg').hidden)dbgShow()};
+g('setx').onclick=()=>{g('set').hidden=true};
+g('set').onclick=e=>{if(e.target==g('set'))g('set').hidden=true};
+document.addEventListener('keydown',e=>{if(e.key=='Escape')g('set').hidden=true});
 g('inv').ondblclick=e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button'))return;openIns(S.inv.find(x=>x.id==c.dataset.pid))};
 g('show').ondblclick=()=>{if(LAST)openIns(LAST)};
 g('ins').onclick=e=>{const b=e.target.closest('button');
